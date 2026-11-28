@@ -8,4 +8,4 @@ Disallow: /images/
 Allow: /
 
 # Полный путь к карте сайта
-Sitemap: http://wounded.publicvm.com/
+Sitemap: https://wounded.publicvm.com/sitemap.xml
